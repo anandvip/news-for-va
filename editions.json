@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-13",
+    "type": "weekly",
+    "title": "VA Graphics Weekly Roundup — December 7–13, 2026",
+    "url": "weekly/2026-12-13.html",
+    "headline": "A week of post-quantum alarms, GPT-6.3 Astra, India–Canada CEPA, and resilient Haryana mushroom farmgates",
+    "summary": "From Monday's GPU rental slide to Sunday's India–Canada free-trade breakthrough and Sonipat's ₹142/kg mushroom print: the complete seven-day arc.",
+    "featured": [
+      {
+        "headline": "AI Models, Chips & Post-Quantum Security",
+        "summary": "OpenAI shipped GPT-6.3 Astra with native audio/video as Gemini 4 pressured incumbents and GPU rental rates slid.",
+        "url": "weekly/2026-12-13.html"
+      },
+      {
+        "headline": "Macro, Trade & Geopolitics",
+        "summary": "The Fed hiked 25 bps, India's October CPI printed 6.09%, and India and Canada concluded CEPA negotiations in Ottawa.",
+        "url": "weekly/2026-12-13.html"
+      },
+      {
+        "headline": "India Agriculture, Fertilizer Policy & Weekly Mushroom Tracker",
+        "summary": "Centre backed its ₹62,370 crore Rabi NBS subsidy, holding Urea at ₹266.50 and DAP at ₹1,350 a bag; Haryana farmgates held firm.",
+        "url": "weekly/2026-12-13.html"
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "type": "daily",
     "title": "VA Graphics Daily Dispatch — Friday, November 27, 2026",
