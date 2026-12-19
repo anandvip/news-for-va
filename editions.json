@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-19",
+    "type": "daily",
+    "title": "VA Graphics Daily Dispatch — Saturday, December 19, 2026",
+    "url": "daily/2026-12-19.html",
+    "headline": "India CPI holds at 6.17% as the BoJ lifts rates to a 31-year high, and tanker strikes push Brent to $89",
+    "summary": "Inflation stays above the RBI's 6% ceiling for a second month, Mistral opens the weights of Mistral 5, and the Centre approves six brownfield urea plants—while Kurukshetra wakes to a clear 11 °C morning with poor air.",
+    "featured": [
+      {
+        "headline": "India Macro & Global Markets",
+        "summary": "CPI 6.17% (rural 6.74%), repo 6.00%; Nifty +0.27% to 25,728.55; Brent $89.04 after eight tankers struck in one day.",
+        "url": "daily/2026-12-19.html"
+      },
+      {
+        "headline": "AI, Science & Developer Watch",
+        "summary": "Mistral 5 Nano and Flash go open-weight, a gene therapy keeps a 100× vision gain at 3 years, and TypeScript 7.1 ships as Next.js deprecates Webpack.",
+        "url": "daily/2026-12-19.html"
+      },
+      {
+        "headline": "India Agriculture, Fertilizer, Grain Stocks & Mushroom Rates",
+        "summary": "Six brownfield urea plants approved under NIPU-2026; central pool at 774.30 LMT; button mushroom ₹85/kg Thanesar, ₹140/kg Sonipat.",
+        "url": "daily/2026-12-19.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "type": "daily",
     "title": "VA Graphics Daily Dispatch — Tuesday, December 15, 2026",
