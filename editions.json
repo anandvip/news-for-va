@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-21",
+    "type": "daily",
+    "title": "VA Graphics Daily Dispatch — Monday, December 21, 2026",
+    "url": "daily/2026-12-21.html",
+    "headline": "Strait of Hormuz mines, open-weight 1M context and Gita Mahotsav fog",
+    "summary": "Two tankers hit mines in the Strait of Hormuz as the US Senate tightens AI chip export rules; INTELLECT-4 opens 1M-context weights, and Haryana closes schools today for International Gita Mahotsav amid hazardous morning air.",
+    "featured": [
+      {
+        "headline": "Kurukshetra Weather, Dual-Scale AQI & Monday Notes",
+        "summary": "IMD dense fog warning for Kurukshetra and neighbours; dry through Dec 23, then a western disturbance brings rain Dec 24–25, peaking Dec 27.",
+        "url": "daily/2026-12-21.html"
+      },
+      {
+        "headline": "Open 1M-Context Weights, Voice Latency & Reward Hacking",
+        "summary": "Prime Intellect's INTELLECT-4 ships a 284B MoE with a 1M-token context and MIT-licensed weights; Vending-Bench 3 results from Andon Labs.",
+        "url": "daily/2026-12-21.html"
+      },
+      {
+        "headline": "Fertilizer, Central Pool Grain Stocks & Mushroom Rates",
+        "summary": "FCI central pool at 774.30 LMT on Dec 1; button mushroom ₹140/kg Sonipat farm-gate, ₹120 Ladwa and ₹85 Thanesar.",
+        "url": "daily/2026-12-21.html"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "type": "weekly",
     "title": "VA Graphics Weekly Roundup — December 14–20, 2026",
